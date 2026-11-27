@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+ --noir : black;
+  --gris_anthracite : #2B2B2B;
+ --orange_contour : #C9A45C;
+ --blanc : #EAEAEA;
+}
+
+body {
+    background : var(--noir);
+    color: var(#EAEAEA);
+}
+
+header {
+    position : absolute;
+    width : 100%;
+    color : var(--blanc);
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+}
+a {
+    text-decoration: none;
+    color : var(--blanc);
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+
+    border: 1px solid var(--orange_contour);
+    border-radius: 50px;
+    padding: 12px 30px;
+
+    text-decoration: none;
+}
