@@ -1,11 +1,16 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 :root{
   --fond:black;
   --ecriture : rgb(203, 169, 0);
   --gris : rgb(36, 36, 36);
 }
+
 body {
-  margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   color: var(--ecriture);
   background-color: var(--fond);
@@ -13,22 +18,20 @@ body {
 
 header {
   background-color: var(--gris);
-  padding: 10px 20px;
-}
-
-header h1 {
-  color: var(--ecriture);
-  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 nav ul {
-  list-style: none;
-  padding: 0;
+  display: flex;
+  gap: 24px;
 }
 
 nav li {
-  display: inline;
-  margin-right: 15px;
+  display: inline-block;
+  margin-right: 20px;
 }
 
 nav a {
@@ -42,28 +45,38 @@ main {
   padding: 20px;
 }
 
-h1, h2 {
-  color: var(--ecriture);
+.projets {
+  display: grid ;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-.projet, .formation {
+.projet, .cursus{
   background-color: var(--gris);
-  text-align: center;
+flex: 1 1 280px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  background-color: var(--fond);
+  color: var(--ecriture);
+  border: 1px;
   border-radius: 10px;
-  margin: 10px 0;
-  padding: 10px;
+  padding: 5px 10px;
+  font-size: 14px;
 }
 
-input, select, textarea {
-  width: 100%;
-  max-width: 400px;
-  padding: 5px;
-  margin-bottom: 10px;
+button:hover {
+  background-color: var(--gris)
 }
-
 footer {
   background-color:var(--gris);
   color: var(--ecriture);
   text-align: center;
-  padding: 5px;
+
 }
