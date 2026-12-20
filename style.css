@@ -10,15 +10,6 @@
   --gris : rgb(36, 36, 36);
 }
 
-:root {
-  --bs-primary-base:#1B7EBE;   
-  --bs-primary-bg:      #FFFFFF;       
-  --bs-primary-contrast: #135B8B;  
-  --bs-primary-fg:      #8FC3E6;    
-  --bs-primary-bg-subtle:    #E3F1FA;  
-  --bs-primary-bg-muted:     #B9DCF2;   
-}
-
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--ecriture);
@@ -59,17 +50,16 @@ main {
   padding: 20px;
 }
 
-.projets {
+.projets, .formation {
   display: grid ;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
-.projet, .cursus{
+.card-body {
   background-color: var(--gris);
-  border-radius: 5px;
-  flex: 1 1 280px;
-  
+  border-radius: 5px;  
+  flex:1;
 }
 
 form {
@@ -85,7 +75,7 @@ label {
 }
 
 button {
-  background-color: var(--fond);
+  background-color: var(--gris);
   color: var(--ecriture);
   border: 1px;
   border-radius: 10px;
@@ -94,7 +84,7 @@ button {
 }
 
 button:hover {
-  background-color: var(--gris)
+  background-color: var(--fond)
 }
 
 footer {
