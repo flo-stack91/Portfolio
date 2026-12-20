@@ -10,6 +10,15 @@
   --gris : rgb(36, 36, 36);
 }
 
+:root {
+  --bs-primary-base:#1B7EBE;   
+  --bs-primary-bg:      #FFFFFF;       
+  --bs-primary-contrast: #135B8B;  
+  --bs-primary-fg:      #8FC3E6;    
+  --bs-primary-bg-subtle:    #E3F1FA;  
+  --bs-primary-bg-muted:     #B9DCF2;   
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--ecriture);
@@ -39,6 +48,11 @@ nav a {
   text-decoration: none;
 }
 
+h2 {
+ margin-bottom: 20px;
+  margin-top: 30px;
+}
+
 main {
   max-width: 900px;
   margin: auto;
@@ -53,13 +67,21 @@ main {
 
 .projet, .cursus{
   background-color: var(--gris);
-flex: 1 1 280px;
+  border-radius: 5px;
+  flex: 1 1 280px;
+  
 }
 
 form {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+label {
+  display: block;
+    margin-bottom: 5px;
+  text-align: center;
 }
 
 button {
@@ -74,9 +96,21 @@ button {
 button:hover {
   background-color: var(--gris)
 }
-footer {
-  background-color:var(--gris);
-  color: var(--ecriture);
-  text-align: center;
 
+footer {
+  color: var(--ecriture);
+  position: fixed;
+  bottom: 0px;
+  width: 100%;
+  text-align: center;
+}
+
+.projets {
+grid-template-columns: 1fr;
+}
+@media (min-width: 769px) {
+.projets {
+grid-template-columns: repeat(3, 
+1fr);
+}
 }
