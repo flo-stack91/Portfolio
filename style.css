@@ -24,20 +24,11 @@ header {
   align-items: center;
 }
 
-nav ul {
-  display: flex;
-  gap: 24px;
+.navbar {
+  color: var(--ecriture);
 }
 
-nav li {
-  display: inline-block;
-  margin-right: 20px;
-}
 
-nav a {
-  color:var(--ecriture);
-  text-decoration: none;
-}
 
 h2 {
  margin-bottom: 20px;
@@ -58,8 +49,12 @@ main {
 
 .card-body {
   background-color: var(--gris);
-  border-radius: 5px;  
+  border-radius: 5px; 
   flex:1;
+}
+
+.card {
+ border-color: var(--ecriture); 
 }
 
 form {
