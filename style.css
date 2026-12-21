@@ -41,7 +41,19 @@ main {
   padding: 20px;
 }
 
-.projets, .formation {
+.presentation {
+display: flex;
+align-items: center;
+gap: 32px;
+}
+.presentation img {
+width: 160px;
+}
+.presentation p {
+flex: 1;
+}
+
+.projets, .etudes {
   display: grid ;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
