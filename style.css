@@ -107,7 +107,7 @@ grid-template-columns: 1fr;
 }
 @media (min-width: 769px) {
 .projets {
-grid-template-columns: repeat(3, 
+grid-template-columns: repeat(3,
 1fr);
 }
 }
